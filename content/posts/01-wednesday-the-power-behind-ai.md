@@ -13,7 +13,6 @@ tags: AI, data centres, electricity, grids, renewables, water, climate, China, U
 image: images/style4.webp
 ---
 
-# The Power Behind the Prompt: Can the AI Boom Grow Without Overloading the World Around It?
 
 *The global electricity figures look manageable. The local consequences are another matter.*
 

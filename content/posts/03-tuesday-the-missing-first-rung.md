@@ -13,7 +13,6 @@ tags: AI, jobs, careers, junior workers, automation, robots, wages, training
 image: images/style4.webp
 ---
 
-# The Missing First Rung: Is AI Quietly Changing Who Gets a Career?
 
 *The mass-unemployment forecast is unproven. The early-career problem is harder to dismiss.*
 

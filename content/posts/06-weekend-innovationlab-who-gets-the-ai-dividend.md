@@ -13,7 +13,6 @@ tags: InnovationLab, automation, productivity, wages, UBI, ownership, economics,
 image: images/style4.webp
 ---
 
-# InnovationLab: Who Gets the AI Dividend?
 
 *A reproducible thought experiment on abundance, wages, ownership and the economic future we are still free to choose.*
 

@@ -13,7 +13,6 @@ tags: AI risk, safety, regulation, governance, inequality, cyber, misinformation
 image: images/style4.webp
 ---
 
-# Two Futures at Once: How to Take AI's Risks Seriously Without Surrendering to Doom
 
 *The strongest reasons for caution and hope increasingly emerge from the same capabilities.*
 

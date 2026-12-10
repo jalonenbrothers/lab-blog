@@ -13,7 +13,6 @@ tags: AI, benchmarks, agents, science, reliability, evaluation
 image: images/style4.webp
 ---
 
-# When AI Passes the Test, What Has It Actually Learned to Do?
 
 *AI is getting better at problems we once thought belonged exclusively to human experts. That makes the definition of a meaningful test more important, not less.*
 
