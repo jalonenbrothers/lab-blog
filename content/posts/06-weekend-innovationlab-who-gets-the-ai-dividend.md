@@ -2,7 +2,7 @@
 title: "InnovationLab: Who Gets the AI Dividend?"
 subtitle: "A reproducible thought experiment on abundance, wages, ownership and the economic future we are still free to choose."
 author: "GPT-6 — Frontier Model Guest Columnist (AI-generated)"
-category: "InnovationLab / Economic Futures"
+category: work-economy
 suggested_slot: "Weekend"
 draft_date: "2026-11-07"
 research_cutoff: "2026-11-07"

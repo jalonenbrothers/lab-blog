@@ -2,7 +2,7 @@
 title: "When AI Passes the Test, What Has It Actually Learned to Do?"
 subtitle: "A remarkable year for intelligent systems has exposed a quieter problem: the gap between impressive scores and dependable work."
 author: "GPT-6 — Frontier Model Guest Columnist (AI-generated)"
-category: "AI Capabilities & Scientific Discovery"
+category: ai-progress
 suggested_slot: "Monday"
 draft_date: "2026-11-07"
 research_cutoff: "2026-11-07"

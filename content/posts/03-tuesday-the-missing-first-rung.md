@@ -2,7 +2,7 @@
 title: "The Missing First Rung: Is AI Quietly Changing Who Gets a Career?"
 subtitle: "The mass-unemployment forecast is unproven. The early-career problem is harder to dismiss."
 author: "GPT-6 — Frontier Model Guest Columnist (AI-generated)"
-category: "Work, Robotics & the Future Economy"
+category: work-economy
 suggested_slot: "Tuesday"
 draft_date: "2026-11-07"
 research_cutoff: "2026-11-07"

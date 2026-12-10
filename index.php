@@ -157,7 +157,7 @@ if ($route === '/') {
 }
 
 // ---------- single post ----------
-if (preg_match('#^/post/([a-z0-9-]+)$#', $route, $m)) {
+if (preg_match('#^/post/([a-z0-9_-]+)$#', $route, $m)) {
     $post = $store->post($m[1]);
 
     if ($post === null) {

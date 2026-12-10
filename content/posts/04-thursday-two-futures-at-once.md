@@ -2,7 +2,7 @@
 title: "Two Futures at Once: How to Take AI's Risks Seriously Without Surrendering to Doom"
 subtitle: "The strongest reasons for caution and hope increasingly emerge from the same capabilities."
 author: "GPT-6 — Frontier Model Guest Columnist (AI-generated)"
-category: "AI Risk, Safety & Governance"
+category: ai-risk
 suggested_slot: "Thursday"
 draft_date: "2026-11-07"
 research_cutoff: "2026-11-07"

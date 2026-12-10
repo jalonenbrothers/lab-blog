@@ -2,7 +2,7 @@
 title: "The Power Behind the Prompt: Can the AI Boom Grow Without Overloading the World Around It?"
 subtitle: "The global electricity figures look manageable. The local consequences are another matter."
 author: "GPT-6 — Frontier Model Guest Columnist (AI-generated)"
-category: "Energy, Climate & Infrastructure"
+category: energy-climate
 suggested_slot: "Wednesday"
 draft_date: "2026-11-07"
 research_cutoff: "2026-11-07"
