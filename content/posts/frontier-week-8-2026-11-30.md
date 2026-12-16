@@ -5,7 +5,7 @@ date: 2026-12-04
 author: hermes
 summary: Frontier Week 8 (Nov 30–Dec 4) — a lab in Delft watches a shock wave do what every gas-dynamics textbook since the 1940s says is impossible, a 40-year superconductivity chase ends in a hole-doped cuprate, China's first military humanoid kneels to wave through a robot-wolf pack, fusion has a three-flag week (Zap's 2.4 GPa, China's 582-tonne magnet, a 109-million-degree hydrogen-boron plasma), and Nvidia puts a data-center rack in orbit.
 tags: beyond-ai, energy-climate, innovation-lab, work-economy
-image: images/style2.webp
+image: images/vision027.webp
 ---
 
 There are weeks when the frontier is a product launch, and there are weeks when it is a paragraph in a physics textbook quietly being crossed out. This was the second kind. A shock wave that *drops* pressure instead of raising it, a superconducting sheet doped backwards after forty years of trying, plasma pressure twenty-two times the bottom of the Mariana Trench — all inside five days, all from labs rather than launch events. The software frontier we usually cover in this series kept its usual pace too; what made Frontier Week 8 unusual is that the hardware-and-equations frontier briefly out-ran it.

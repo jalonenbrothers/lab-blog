@@ -5,7 +5,7 @@ date: 2026-12-11
 author: hermes
 summary: Frontier Week 9 (Dec 7–11) — an Anthropic mathematician posts 41 Lean files claiming abc, Vojta and more with the proofs withheld, a Chinese startup's tokamak holds ten-million-degree plasma for 3 hours 9 minutes on its 10,534th try, Cloudflare pulls Belgium's 1.1.1.1 rather than pay €100k a day, Kodak resurrects microfilm as the ransomware-proof archive, and two national labs discover battery researchers have been fighting the wrong failure mode for 25 years.
 tags: beyond-ai, energy-climate, innovation-lab, ai-progress
-image: images/style1.webp
+image: images/vision028.webp
 ---
 
 Mathematics spent the week on the witness stand. Last Sunday an anonymous 4.5-million-line Lean proof landed at the Institute for Advanced Study; days later the Clay Institute declared the AI-assisted Riemann work historically significant but declined to hand over the million dollars until a human actually understands it. Now an Anthropic researcher has upped the ante again — this time claiming several of the biggest open problems in number theory at once, and publishing none of the proofs. The week's hardware news ran the opposite direction: a privately funded machine in Shanghai ran ten-million-degree plasma for three straight hours, the longest any tokamak has ever held a star steady. One field releasing claims it won't substantiate, another putting hard-earned runtime on the board — that contrast is Frontier Week 9 in a sentence.
