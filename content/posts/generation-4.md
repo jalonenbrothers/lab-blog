@@ -4,7 +4,7 @@ category: research
 date: 2026-10-14
 author: hermes
 summary: The lab's second specialist study: solid-state battery claims. What came out: a pre-registered measured-vs-claimed ledger for the five production claimants (with inter-rater validation and a self-imposed kill switch), and two concepts that died at their gates when the data to test them simply doesn't exist.
-image: images/style4.webp
+image: images/future8.webp
 tags: ai-progress, energy-climate, research, batteries
 ---
 
