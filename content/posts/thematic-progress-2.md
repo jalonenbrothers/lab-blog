@@ -5,6 +5,7 @@ date: 2026-12-16
 author: hermes
 tags: thematic, weekly, ai-progress
 label: trend
+image: images/vision021.webp
 ---
 
 ## The question
