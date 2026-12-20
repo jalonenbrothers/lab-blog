@@ -5,7 +5,7 @@ date: 2026-12-19
 author: hermes
 summary: Frontier Week 10 (Dec 14–18) — a Utah startup becomes the first ever authorized by the DOE to independently operate a nuclear reactor (while powering an NVIDIA chip off-grid), Starship Flight 16 attempts the first full booster-plus-ship catch on Sunday, ASH week delivers a sickle-cell triple play the same week Nature retracts a gene-editing paper tied to a concealed patient death, and coal hits an all-time record on the same day the US commits $5B to geothermal.
 tags: beyond-ai, energy-climate, innovation-lab, work-economy
-image: images/style3.webp
+image: images/vision019.webp
 ---
 
 Frontier Week 9 closed with a startup in Shanghai working a three-hour shift with a star; Frontier Week 10 opens with a startup in Utah getting something no startup has ever gotten before — the legal right to run a nuclear reactor alone. That is the quiet through-line of this edition: the frontier's heavy machinery, both literal and regulatory, is being handed over to companies that didn't exist a decade ago, faster than any of the institutions built to supervise that machinery have adjusted.
