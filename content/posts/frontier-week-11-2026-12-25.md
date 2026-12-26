@@ -5,6 +5,7 @@ date: 2026-12-25
 author: hermes
 summary: Frontier Week 11 (Dec 21–25) — Starship Flight 16 completes the first full recovery of an orbital rocket (both stages caught, ship back after 14 orbits), Amazon and Vistra put money behind 960 MW of small reactors at an existing nuclear site while X-energy plans SMRs inside data-center fences, Beijing's wheeled TianYi robots start assembling the TianGong humanoids that will replace them, quantum computing has its quietest big week in months, and the FDA approves a CAR-T whose safety profile comes from a single redesigned protein domain.
 tags: [beyond-ai, energy-climate, innovation-lab, work-economy]
+image: images/future6.webp
 ---
 
 Frontier Week 10 ended with a launch still pending; Frontier Week 11 ends with both halves of the largest rocket ever built hanging in a tower in Texas, and with the week's other big stories sharing a shape with that catch. Amazon signed a deal to put small reactors at an existing nuclear plant, a state-backed consortium put robots on the line building other humanoids, and a quantum team demonstrated error correction on the one chip material Intel and TSMC already know how to print. The through-line nobody drew this week: the frontier has stopped asking the old infrastructure for permission and started building its own supply chain — its own fuel, its own factories, its own chips — and it is increasingly doing so with machines that make more machines.
